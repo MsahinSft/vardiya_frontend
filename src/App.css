@@ -1,0 +1,149 @@
+/* src/App.css */
+.App {
+  max-width: 1300px;
+  /* Geniş ekranlar için biraz daha yer */
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.App-header {
+  text-align: center;
+  color: #2c3e50;
+  /* Koyu mavi-gri başlık */
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  /* Küçük ekranlarda alt alta gelmesi için */
+  gap: 30px;
+}
+
+.column {
+  flex: 1;
+  /* Sütunların eşit yer kaplaması */
+  min-width: 400px;
+  /* Sütunların çok daralmasını engelle */
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  /* Hafif iç gölge */
+}
+
+.form-container h3,
+.list-container h3 {
+  color: #34495e;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 5px;
+  font-size: 0.9rem;
+}
+
+button.btn-create {
+  background-color: #27ae60;
+  /* Yeşil */
+  color: white;
+}
+
+button.btn-create:hover {
+  background-color: #219150;
+}
+
+button.btn-update {
+  background-color: #f39c12;
+  /* Turuncu */
+  color: white;
+  font-size: 0.8em;
+  padding: 5px 8px;
+}
+
+button.btn-update:hover {
+  background-color: #e67e22;
+}
+
+button.btn-delete {
+  background-color: #e74c3c;
+  /* Kırmızı */
+  color: white;
+  font-size: 0.8em;
+  padding: 5px 8px;
+}
+
+button.btn-delete:hover {
+  background-color: #c0392b;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #fff;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+li span {
+  flex-grow: 1;
+  word-break: break-all;
+  /* Uzun email adresleri taşmasın */
+}
+
+li .actions {
+  flex-shrink: 0;
+  /* Butonlar küçülmesin */
+}
+
+.error {
+  color: #e74c3c;
+  font-weight: 600;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #ffebee;
+  border: 1px solid #e74c3c;
+  border-radius: 4px;
+}
